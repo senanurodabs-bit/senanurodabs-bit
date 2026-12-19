@@ -40,5 +40,5 @@ Quantified gender-based price disparities in consumer products using **paired t-
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Email:** [Add your email here]
+- **LinkedIn:** [linkedin.com/in/senanurodabas]
+- **Email:** [senanurodabs@gmail.com]
